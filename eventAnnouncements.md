@@ -4,6 +4,8 @@ The CCDI Events Announcements page brings together news announcements and detail
 
 # Upcoming Events
 
+Stay tuned for more upcoming CCDI events.
+
 # Past Events, Webinars, and Workshops
 [Building a Learning Health System: From Directive to Discovery](https://events.cancer.gov/ods/workshop/registration)  
 12/2/26-12/3/26
