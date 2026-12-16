@@ -33,6 +33,52 @@ newsImgUrlList:
   updateImgFederation: 'https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_Federation.png'
 ---
 
+# CCDI cBioPortal December 2026 Release
+### December 18, 2026 | CCDI Application Updates
+
+| | |
+| --- | --- |
+| <p>The December 2026 release adds UCSF Pediatric Malignancies (phs002430) to the CCDI cBioPortal Cancer Data Explorer, bringing the total to 10 datasets. Explore whole genome sequencing and RNA-Seq of pediatric solid tumors, patient-derived xenografts (PDXs), and commercial PDX-derived cell lines, spanning 359 samples across 239 patients.</p> | <img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_Misc_News.png" width="220" alt="updateImgMiscNews"> |
+
+| Property | Value |
+| --- | --- |
+| id | cbio_12182026 |
+| slug | Explore new pediatric tumor data in CCDI cBioPortal Cancer Data Explorer |
+| latestUpdate | true |
+| latestUpdateOrder | 2 |
+
+---
+
+# CCDI Data Catalog Adds Two New Resources and Improves Search
+### December 18, 2026 | CCDI Application Updates
+
+| | |
+| --- | --- |
+| <p>The December 2026 release of <a href="https://datacatalog.ccdi.cancer.gov/">Childhood Cancer Data Initiative Data Catalog</a>, version 1.6.0, includes two new resources: Vivli and New Approaches to Neuroblastoma Therapy. The global search functionality was enhanced to search metadata and better support phrase-based queries.</p> | <img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_CCDC.png" width="220" alt="updateImgCCDC"> |
+
+| Property | Value |
+| --- | --- |
+| id | ccdc_12182026 |
+| slug | Check out the latest added resources, Vivli and New Approaches to Neuroblastoma Therapy |
+| latestUpdate | true |
+| latestUpdateOrder | 3 |
+
+---
+
+# C3DC Data Release 11.0 & Software Version 2.1.0
+### December 18, 2026 | CCDI Data Updates
+
+| | |
+| --- | --- |
+| <p>This release includes two new studies (<a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs004306">phs004306</a> and <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs004017">phs004017</a>) and updates to seven existing CCDI studies (<a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs002790">phs002790</a>, <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003160">phs003160</a>, <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003161">phs003161</a>, <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003162">phs003162</a>, <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003163">phs003163</a>, <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003164">phs003164</a>, and <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003975">phs003975</a>). Software version 2.1.0 introduces an Imaging Data table that links directly to the Imaging Data Commons. It also brings the participant, diagnosis, treatment, treatment response, and survival information together in a unified Participants table on the <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants">Explore Dashboard</a> for easier and complete data review. See the <a href="https://clinicalcommons.ccdi.cancer.gov/release-notes-pdf">release notes</a> for details.</p> | <img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_C3DC.png" width="220" alt="updateImgC3DC"> |
+
+| Property | Value |
+| --- | --- |
+| id | c3dc_12182026 |
+| slug | Explore new studies, Imaging Data Commons integration, and a unified Participants table for easier review |
+
+---
+
 # CCDI cBioPortal November 2026 Release
 ### November 24, 2026 | CCDI Application Updates
 
@@ -44,8 +90,6 @@ newsImgUrlList:
 | --- | --- |
 | id | cbio_11242026 |
 | slug | Explore Three New Datasets in CCDI cBioPortal! |
-| latestUpdate | true |
-| latestUpdateOrder | 2 |
 
 # 16 new datasets and a new resource to explore
 ### November 24, 2026 | CCDI Application Updates
