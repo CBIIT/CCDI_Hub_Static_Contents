@@ -65,20 +65,6 @@ newsImgUrlList:
 
 ---
 
-# C3DC Data Release 11.0 & Software Version 2.1.0
-### December 18, 2026 | CCDI Data Updates
-
-| | |
-| --- | --- |
-| <p>This release includes two new studies (<a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs004306">phs004306</a> and <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs004017">phs004017</a>) and updates to seven existing CCDI studies (<a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs002790">phs002790</a>, <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003160">phs003160</a>, <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003161">phs003161</a>, <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003162">phs003162</a>, <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003163">phs003163</a>, <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003164">phs003164</a>, and <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants?dbgap_accession=phs003975">phs003975</a>). Software version 2.1.0 introduces an Imaging Data table that links directly to the Imaging Data Commons. It also brings the participant, diagnosis, treatment, treatment response, and survival information together in a unified Participants table on the <a href="https://clinicalcommons.ccdi.cancer.gov/exploreParticipants">Explore Dashboard</a> for easier and complete data review. See the <a href="https://clinicalcommons.ccdi.cancer.gov/release-notes-pdf">release notes</a> for details.</p> | <img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_C3DC.png" width="220" alt="updateImgC3DC"> |
-
-| Property | Value |
-| --- | --- |
-| id | c3dc_12182026 |
-| slug | Explore new studies, Imaging Data Commons integration, and a unified Participants table for easier review |
-
----
-
 # CCDI cBioPortal November 2026 Release
 ### November 24, 2026 | CCDI Application Updates
 
