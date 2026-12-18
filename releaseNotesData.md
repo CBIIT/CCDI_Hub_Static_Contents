@@ -1,3 +1,190 @@
+# CCDI Hub Release 3.1.3
+### December 18, 2026 | Release Notes
+
+<img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_Release_Notes.png" align="right" width="220" alt="updateImgReleaseNotes">
+
+The CCDI Hub version 3.1.3 release includes additions to the CCDI FAQs and CCDI-Supported Publications list, as well as standard monthly updates to the Molecular Characterization Initiative (MCI) and Events Announcements pages. The Release Notes and News pages were updated with the latest information and security fixes were applied where relevant. 
+
+Additional details are listed below:
+
+### Statistics at a Glance
+
+#### v3.1.3 Summary
+
+- **28th** Release
+- **8** [Tools](https://ccdi.cancer.gov/tools) supported by CCDI
+- **119** [Publications](https://ccdi.cancer.gov/publications) supported by CCDI
+- **9,945** Participants with available genomic and clinical data in [MCI](https://ccdi.cancer.gov/MCI)
+- **51** Studies indexed in [CCDI Explore](https://clinicalcommons.ccdi.cancer.gov/exploreParticipants)
+
+### CCDI Hub Site Updates
+
+#### General Site
+
+- Added 2 past events and updated 1 event to indicate completion on the CCDI Events Announcements page
+- Added 9 publications to the CCDI-Supported Publications page
+- Added a topic about sharing de-identified data to the CCDI FAQs
+- Resolved security vulnerabilities
+- Updated news feed with relevant entries
+- Updated release notes feed and pdf with latest release details
+
+#### Molecular Characterization Initiative page
+
+- Updated enrollment through December 14, 2026
+
+
+| Property | Value |
+| --- | --- |
+| id | hub_release_12182026 |
+| version | v3.1.3 |
+| slug | Browse the latest MCI enrollment data and December updates to CCDI resources |
+| contentType | |
+| latestUpdate | true |
+| latestUpdateOrder | 1 |
+
+# CCDI Hub Release 3.1.2
+### November 24, 2026 | Release Notes
+
+<img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_Release_Notes.png" align="right" width="220" alt="updateImgReleaseNotes">
+
+CCDI Hub version 3.1.2 features an expanded Stats At A Glance feature on the Home page that provides a brief summary about and links to various CCDI resources. The Molecular Characterization Initiative (MCI), Events Announcements, Release Notes, and News pages were brought current with standard monthly updates. A glossary of data and file types was added to the MCI page.
+
+Additional details are listed below:
+
+### Statistics at a Glance
+
+#### v3.1.2 Summary
+
+- **27th** Release
+- **1** [Event](https://ccdi.cancer.gov/ccdi-events-announcements) upcoming
+- **8** [Tools](https://ccdi.cancer.gov/tools) supported by CCDI
+- **110** [Publications](https://ccdi.cancer.gov/publications) supported by CCDI
+- **9,729** Participants with available genomic and clinical data in [MCI](https://ccdi.cancer.gov/MCI)
+- **49** Studies indexed in [CCDI Explore](https://clinicalcommons.ccdi.cancer.gov/exploreParticipants)
+
+### CCDI Hub Site Updates
+
+#### General Site
+
+- Added 1 upcoming event, updated 1 event to indicate completion, and added 4 past events on the CCDI Events Announcements page
+- Added new summaries to Stats At A Glance summary on the Home page
+- Resolved security vulnerabilities
+- Updated news feed with relevant entries
+- Updated release notes feed and pdf with latest release details
+
+#### Molecular Characterization Initiative page
+
+- Added link to glossary of “CCDI MCI Data Types and File Outputs” in Accessing MCI Data and Tools section
+- Updated enrollment through November 9, 2026
+
+
+| Property | Value |
+| --- | --- |
+| id | hub_release_11242026 |
+| version | v3.1.2 |
+| slug | November updates plus a new glossary of CCDI MCI Data Types and File Outputs |
+| contentType | |
+
+# CCDI Hub Release 3.1.1
+### October 28, 2026 | Release Notes
+
+<img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_Release_Notes.png" align="right" width="220" alt="updateImgReleaseNotes">
+
+CCDI Hub version 3.1.1 includes standard monthly updates to the Molecular Characterization Initiative (MCI) page and Events Announcements, plus other content additions. Graphics were updated on the Federation and MCI resource pages, text was updated on the About and Data Usage Policies and Terms pages, and changes to supporting documentation have been made where appropriate.
+
+Additional details are listed below:
+
+### Statistics at a Glance
+
+#### v3.1.1 Summary
+
+- **26th** Release
+- **1** [Event](https://ccdi.cancer.gov/ccdi-events-announcements) upcoming
+- **8** [Tools](https://ccdi.cancer.gov/tools) supported by CCDI
+- **108** [Publications](https://ccdi.cancer.gov/publications) supported by CCDI
+- **9,222** Participants with available genomic and clinical data in [MCI](https://ccdi.cancer.gov/MCI)
+- **45** Studies indexed in [CCDI Explore](https://clinicalcommons.ccdi.cancer.gov/exploreParticipants)
+
+### CCDI Hub Site Updates
+
+#### General Site
+
+- Added 1 event to the list of past events on CCDI Events Announcement page
+- Added link to Participants Statistics Dashboard and added version number to CPI Stats at a Glance summary on CPI resource page 
+- Fixed broken link on CCDI FAQs page
+- Resolved security vulnerabilities
+- Updated About page text
+- Updated CCDI Data Federation resource page graphic
+- Updated CCDI Hub Home page with description and link to CCDI Explore below the menu
+- Updated Data Usage Policies & Terms text
+- Updated news feed with relevant entries
+- Updated release notes feed and pdf with latest release details
+
+#### Molecular Characterization Initiative page
+
+- Updated enrollment through October 2, 2026
+- Updated Data generation and sharing workflow graphic
+- Updated list of ineligible participants as of October 2026
+
+
+| Property | Value |
+| --- | --- |
+| id | hub_release_10282026 |
+| version | v3.1.1 |
+| slug | October MCI enrollment and about content updates |
+| contentType | |
+
+# CCDI Hub Release 3.1.0
+### October 6, 2026 | Release Notes
+
+<img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_Release_Notes.png" align="right" width="220" alt="updateImgReleaseNotes">
+
+Version 3.1.0 of the CCDI Hub includes a variety of content additions, security updates, and redirects of legacy links to support the new CCDI Explore experience. Five new publications were added to the CCDI-Supported Publications page, and the Events Announcements page was updated with two past archived events and the successful completion of the 2026 CCDI Symposium. A broken link in the User Guide was fixed, and additional links that will no longer be supported on the CCDI Hub have been redirected to the corresponding new content on C3DC. The Molecular Characterization Initiative (MCI) page has been updated with September enrollment counts, and changes to supporting documentation have been made where appropriate.
+
+Additional details are listed below:
+
+### Statistics at a Glance
+
+#### v3.1.0 Summary
+
+- **25th** Release
+- **1** [Event](https://ccdi.cancer.gov/ccdi-events-announcements) upcoming
+- **8** [Tools](https://ccdi.cancer.gov/tools) supported by CCDI
+- **108** [Publications](https://ccdi.cancer.gov/publications) supported by CCDI
+- **9,222** Participants with available genomic and clinical data in [MCI](https://ccdi.cancer.gov/MCI)
+- **45** Studies indexed in [CCDI Explore](https://clinicalcommons.ccdi.cancer.gov/exploreParticipants)
+
+### CCDI Hub Site Updates
+
+#### General Site
+
+- Added 3 events to the list of past events on CCDI Events Announcement page
+- Added 5 new publications in CCDI-Supported Publications page
+- Fixed incorrect link in User Guide
+- Redirected old URLs for Cohort Analyzer, Data Model, Data Access Guide, Explore Dashboard, and Studies list to the new URLs in C3DC
+- Resolved security vulnerabilities
+- Updated CCDI Data Submission Guide (PDF)
+- Updated Federation resource page content
+- Updated NCCR Explorer count in CCDI Stats at a Glance on the Home page
+- Updated news feed with relevant entries
+- Updated release notes feed and pdf with latest release details
+- Updated tool name for MCI JSON2TSV on tools page and associated help page
+
+
+#### Molecular Characterization Initiative page
+
+- Updated enrollment through September 14, 2026
+- Updated list of ineligible participants as of August 2026
+
+
+| Property | Value |
+| --- | --- |
+| id | hub_release_10062026 |
+| version | v3.1.0 |
+| slug | Updated organization of CCDI Explore, resources, and supporting documentation |
+| contentType | |
+  
+
 # CCDI Hub Release 3.0.0
 ### September 10, 2026 | Release Notes
 
@@ -62,8 +249,7 @@ Additional details are listed below:
 | version | v3.0.0 |
 | slug | Updated organization of CCDI Explore, resources, and supporting documentation |
 | contentType | |
-| latestUpdate | true |
-| latestUpdateOrder | 1 |
+
 
 # CCDI Hub Release 2.12.0
 ### July 31, 2026 | Release Notes

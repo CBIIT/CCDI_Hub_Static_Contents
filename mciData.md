@@ -18,6 +18,7 @@ navTitles:
 
 The CCDI Molecular Characterization Initiative (MCI) provides state-of-the-art molecular testing at no cost to newly diagnosed children, adolescents, and young adults (AYAs) up to age 25 with central nervous system (CNS) tumors, soft tissue sarcomas (STS), certain rare (RAR) childhood cancers, high-risk neuroblastomas (NBL), and metastatic Ewing sarcomas (EWS) being treated at a Children’s Oncology Group (COG)–affiliated hospital. AYAs aged 25-39 from a National Clinical Trials Network (NCTN) member institution can enroll in the MCI through COG's Project AYA if they are being screened for eligibility to participate in a COG-sponsored clinical trial. The goal of this initiative is to enhance the understanding of the genetic factors involved in pediatric cancers and to provide timely, clinically relevant findings to doctors and families. This project uses Project:EveryChild (APEC14B1) to enroll participants, collect specimens, and annotate clinical data. The results of genetic testing will be shared with the treating physician and participants or their family, aiding in treatment decisions. This will also determine eligibility for certain planned COG clinical trials.
 
+
 For an overview of this initiative, [access the MCI web page on cancer.gov](https://www.cancer.gov/research/areas/childhood/childhood-cancer-data-initiative/data-ecosystem/molecular-characterization).
 
 ## Enrollment and Participation
@@ -27,26 +28,26 @@ For an overview of this initiative, [access the MCI web page on cancer.gov](http
 The MCI enrollment metrics are based on counts of patients enrolled with MCI through Project:EveryChild (APEC14B1) and are based on monthly COG reporting.
 
 ```mci-disease-table
-title: 'Enrollments in MCI (APEC14B1-MCI) by Diagnosis Type as of August 10, 2026'
+title: 'Enrollments in MCI (APEC14B1-MCI) by Diagnosis Type as of December 14, 2026'
 header:
   - ''
   - Primary Diagnosis Disease Group
   - Number of Participants
 body:
   - name: Central Nervous System
-    value: 6297
+    value: 6888
   - name: Soft Tissue Sarcoma
-    value: 1882
+    value: 2013
   - name: Rare Tumors
-    value: 1010
+    value: 1119
   - name: Neuroblastoma
-    value: 918
+    value: 1050
   - name: Ewing Sarcoma
-    value: 101
+    value: 130
 ```
 
 ```mci-map
-title: 'Enrollment Counts by State as of August 10, 2026'
+title: 'Enrollment Counts by State as of December 14, 2026'
 data:
   - - 110
     - 540
@@ -55,63 +56,63 @@ data:
   - - 638
     - 420
     - ALABAMA
-    - 201
+    - 219
   - - 550
     - 390
     - ARKANSAS
-    - 37
+    - 41
   - - 240
     - 430
     - ARIZONA
-    - 140
+    - 148
   - - 100
     - 280
     - CALIFORNIA
-    - 789
+    - 846
   - - 320
     - 290
     - COLORADO
-    - 62
+    - 71
   - - 834
     - 228
     - CONNECTICUT
-    - 90
+    - 102
   - - 790
     - 305
     - DISTRICT OF COLUMBIA
-    - 97
+    - 112
   - - 810
     - 290
     - DELAWARE
-    - 91
+    - 97
   - - 735
     - 500
     - FLORIDA
-    - 532
+    - 581
   - - 720
     - 450
     - GEORGIA
-    - 270
+    - 296
   - - 340
     - 630
     - HAWAII
-    - 31
+    - 33
   - - 505
     - 250
     - IOWA
-    - 131
+    - 144
   - - 240
     - 220
     - IDAHO
-    - 61
+    - 66
   - - 600
     - 320
     - ILLINOIS
-    - 185
+    - 202
   - - 638
     - 285
     - INDIANA
-    - 164
+    - 182
   - - 490
     - 330
     - KANSAS
@@ -119,35 +120,35 @@ data:
   - - 670
     - 330
     - KENTUCKY
-    - 106
+    - 115
   - - 550
     - 460
     - LOUISIANA
-    - 75
+    - 89
   - - 840
     - 208
     - MASSACHUSETTS
-    - 108
+    - 128
   - - 785
     - 288
     - MARYLAND
-    - 163
+    - 172
   - - 860
     - 120
     - MAINE
-    - 34
+    - 36
   - - 645
     - 210
     - MICHIGAN
-    - 208
+    - 236
   - - 515
     - 150
     - MINNESOTA
-    - 282
+    - 315
   - - 530
     - 310
     - MISSOURI
-    - 261
+    - 297
   - - 320
     - 135
     - MONTANA
@@ -155,99 +156,99 @@ data:
   - - 600
     - 420
     - MISSISSIPPI
-    - 78
+    - 84
   - - 785
     - 355
     - NORTH CAROLINA
-    - 314
+    - 349
   - - 440
     - 135
     - NORTH DAKOTA
-    - 39
+    - 45
   - - 460
     - 285
     - NEBRASKA
-    - 93
+    - 105
   - - 843
     - 185
     - NEW HAMPSHIRE
-    - 18
+    - 20
   - - 815
     - 265
     - NEW JERSEY
-    - 117
+    - 129
   - - 330
     - 430
     - NEW MEXICO
-    - 50
+    - 54
   - - 160
     - 260
     - NEVADA
-    - 11
+    - 12
   - - 795
     - 190
     - NEW YORK
-    - 569
+    - 619
   - - 690
     - 300
     - OHIO
-    - 560
+    - 601
   - - 490
     - 410
     - OKLAHOMA
-    - 137
+    - 155
   - - 150
     - 200
     - OREGON
-    - 112
+    - 121
   - - 780
     - 245
     - PENNSYLVANIA
-    - 371
+    - 404
   - - 853
     - 222
     - RHODE ISLAND
-    - 62
+    - 69
   - - 720
     - 395
     - SOUTH CAROLINA
-    - 143
+    - 160
   - - 410
     - 195
     - SOUTH DAKOTA
-    - 16
+    - 17
   - - 675
     - 370
     - TENNESSEE
-    - 215
+    - 231
   - - 480
     - 490
     - TEXAS
-    - 930
+    - 1014
   - - 240
     - 275
     - UTAH
-    - 177
+    - 196
   - - 765
     - 310
     - VIRGINIA
-    - 156
+    - 174
   - - 825
     - 170
     - VERMONT
-    - 33
+    - 36
   - - 150
     - 100
     - WASHINGTON
-    - 463
+    - 506
   - - 570
     - 190
     - WISCONSIN
-    - 286
+    - 311
   - - 720
     - 330
     - WEST VIRGINIA
-    - 16
+    - 19
   - - 320
     - 220
     - WYOMING
@@ -267,7 +268,7 @@ keyboardInstructions:
 
 ### MCI Participation
 
-Patients are required to enroll in APEC14B1 before participating in MCI, and those eligible to participate need to enroll in MCI and consent to molecular characterization. Currently, only patients with newly diagnosed CNS, STS, RAR, NBL, and EWS tumors will be eligible to participate. Patients enrolling in APEC14B1 with secondary or second malignancy are not eligible to participate in MCI. For a list of ineligible participants whose data have been removed, please refer to this list: [phs002790_MCI_Ineligible_patient_list_COG_Aug2025.txt](https://d2xnga7irezzit.cloudfront.net/ccdi_hub_files/phs002790_MCI_Ineligible_patient_list_COG_Aug2025.txt)
+Patients are required to enroll in APEC14B1 before participating in MCI, and those eligible to participate need to enroll in MCI and consent to molecular characterization. Currently, only patients with newly diagnosed CNS, STS, RAR, NBL, and EWS tumors will be eligible to participate. Patients enrolling in APEC14B1 with secondary or second malignancy are not eligible to participate in MCI. For a list of ineligible participants whose data have been removed, please refer to this list: [phs002790_MCI_Ineligible_patient_list_COG_Oct2026.txt](https://d2xnga7irezzit.cloudfront.net/ccdi_hub_files/phs002790_MCI_Ineligible_patient_list_COG_Oct2026.txt)
 
 ## MCI Testing Types and Results
 
@@ -347,7 +348,7 @@ MCI data can be accessed through the CCDI Data Ecosystem, which includes molecul
 
 CCDI studies are summarized and indexed in the [Explore Dashboard](https://clinicalcommons.ccdi.cancer.gov/exploreParticipants), where you can export row-level metadata for participants, samples, or files. To download study metadata, open the Studies filter set from the left-hand menu, expand the Study Name category, and scroll to find the Molecular Characterization Initiative. Alternatively in the Studies filter set, you can expand the dbGaP Accession category and scroll to find accession phs002790. Select the checkbox next to either Molecular Characterization Initiative or phs002790, then locate the Metadata column under Studies and click to download the study’s metadata. Then, select the cohorts of your interest.
 
-Alternatively, the shopping cart feature on the dashboard allows users to select and manage files of interest. You can download a comma-separated values (CSV) file manifest or export the manifest directly to the Cancer Genomics Cloud (CGC) for further analysis. This [user guide](https://clinicalcommons.ccdi.cancer.gov/user-guide) provides information on how to find, request, access, download, and analyze controlled-access data. For questions, contact [ncichildhoodcancerdatainitiative@mail.nih.gov](mailto:ncichildhoodcancerdatainitiative@mail.nih.gov).
+Alternatively, the shopping cart feature on the dashboard allows users to select and manage files of interest. A glossary of available file types from MCI clinical testing and research characterization is available [here](https://cbiit.github.io/CCDI_Hub_Assets/PDF/Resources/MCI/CCDI_MCI_Data_Types_and_File_Outputs.pdf). You can download a comma-separated values (CSV) file manifest or export the manifest directly to the Cancer Genomics Cloud (CGC) for further analysis. This [user guide](https://clinicalcommons.ccdi.cancer.gov/user-guide) provides information on how to find, request, access, download, and analyze controlled-access data. For questions, contact [ncichildhoodcancerdatainitiative@mail.nih.gov](mailto:ncichildhoodcancerdatainitiative@mail.nih.gov).
 
 A subset of MCI participants have data accessible through the [CCDI cBioPortal Cancer Data Explorer](https://cbioportal.ccdi.cancer.gov/). This user-friendly instance of cBioPortal allows users with any level of computational expertise to explore and analyze data with no additional downloading or processing requirements.
 
@@ -356,7 +357,7 @@ MCI H&E-stained images in Digital Imaging and Communications in Medicine (DICOM)
 Note for investigators planning to use data from different resources: If you intend to utilize data from institutions that enroll patients in the Molecular Characterization Initiative, please note that the data available on this site may be identical to the data collected from the submitting clinical sites.
 
 ```responsive-img
-wide: 'https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/Resources/MCI/MCI_CCDI_Data_Ecosystem_06222026.png'
+wide: 'https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/Resources/MCI/MCI_CCDI_Data_Ecosystem_10222026.png'
 mobile: 'https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/Resources/MCI/MCI_CCDI_Data_Ecosystem_Mobile.png'
 alt: 'Infographic depicting the MCI assays and data types, and the data flow to patients, providers, and the CCDI Data Ecosystem'
 Caption: "Data generation and sharing workflow: Biospecimens collected from COG Project:EveryChild participants enrolled in the MCI are processed through coordinated clinical and research pipelines. Clinical sequencing is performed in a CLIA-certified laboratory, with results returned to patients and providers, while research characterization generates additional data, such as WGS, transcriptomics, proteomics, and metabolomics. Deidentified clinical, molecular, and imaging data are made available through the CCDI Data Ecosystem, with the CCDI cBioPortal Cancer Data Explorer enabling visualization and exploration of the analyzed data."
