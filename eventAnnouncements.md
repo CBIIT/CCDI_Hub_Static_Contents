@@ -4,7 +4,8 @@ The CCDI Events Announcements page brings together news announcements and detail
 
 # Upcoming Events
 
-Stay tuned for more upcoming CCDI events.
+[CCDI Webinar: Sharing Expert Knowledge on Pediatric Cancer Variants](https://events.cancer.gov/ccdi/webinar/registration)  
+1/12/27
 
 # Past Events, Webinars, and Workshops
 [Building a Learning Health System: From Directive to Discovery](https://events.cancer.gov/ods/workshop/registration)  
