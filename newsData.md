@@ -33,6 +33,22 @@ newsImgUrlList:
   updateImgFederation: 'https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_Federation.png'
 ---
 
+# CCDI Webinar: Sharing Expert Knowledge on Pediatric Cancer Variants
+### December 28, 2026 | News
+
+| | |
+| --- | --- |
+| <p>Join the next CCDI Monthly Webinar Series on January 12 to explore how expert-curated pediatric cancer variant classifications and their supporting evidence can be shared across the CCDI data ecosystem. Nationwide Children’s Hospital Principal Investigator Dr. Alex Wagner will cover how the Institute for Genomic Medicine is making genomic variant knowledge available as a standards-based resource. <a href="https://events.cancer.gov/ccdi/webinar/registration" target="_blank" rel="noopener noreferrer">Register for the event</a>.</p> | <img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_January%2012-%20AlexWagner.png" width="220" alt="Portrait of Alex Wagner"> |
+
+| Property | Value |
+| --- | --- |
+| id | ccdi_webinar_12282026 |
+| slug | Join the next CCDI Monthly Webinar Series on January 12. Register now! |
+| latestUpdate | true |
+| latestUpdateOrder | 1 |
+
+---
+
 # CCDI cBioPortal December 2026 Release
 ### December 18, 2026 | CCDI Application Updates
 
@@ -45,7 +61,7 @@ newsImgUrlList:
 | id | cbio_12182026 |
 | slug | Explore new pediatric tumor data in CCDI cBioPortal Cancer Data Explorer |
 | latestUpdate | true |
-| latestUpdateOrder | 2 |
+| latestUpdateOrder | 3 |
 
 ---
 
@@ -60,8 +76,6 @@ newsImgUrlList:
 | --- | --- |
 | id | ccdc_12182026 |
 | slug | Check out the latest added resources, Vivli and New Approaches to Neuroblastoma Therapy |
-| latestUpdate | true |
-| latestUpdateOrder | 3 |
 
 ---
 
