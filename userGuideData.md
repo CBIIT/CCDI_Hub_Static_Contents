@@ -14,9 +14,9 @@ navTitles:
 
 ## Introduction
 
-This document provides information about how to use the Childhood Cancer Data Initiative (CCDI) Hub, including how to search for open CCDI data available through other CCDI applications.
+This document provides information about how to use the [Childhood Cancer Data Initiative (CCDI) Hub](https://ccdi.cancer.gov/explore), including how to search for open CCDI data available through other CCDI applications.
 
-Note that CCDI studies are indexed in the [CCDI Explore Dashboard](https://ccdi.cancer.gov/explore) at the file level from the C3DC application. Additional CCDI applications and other resources are described in informational pages and available through the various Hub menus. Related resources—internal and external to CCDI—are linked where relevant. Application and data update summaries and other announcements are available to browse from the [News](https://ccdi.cancer.gov/news) page, with full release details available from the Release Notes page. Additional user documentation details general site usage and data use terms and best practices.
+Note that CCDI studies are indexed in the CCDI Explore Dashboard at the file level from the C3DC application. Additional CCDI applications and other resources are described in informational pages and available through the various Hub menus. Related resources—internal and external to CCDI—are linked where relevant. Application and data update summaries and other announcements are available to browse from the [News](https://ccdi.cancer.gov/news) page, with full release details available from the Release Notes page. Additional user documentation details general site usage and data use terms and best practices.
 
 A list of all CCDI studies released is available through the [CCDI Childhood Cancer Data Catalog](https://datacatalog.ccdi.cancer.gov/resource/CCDI).
 
@@ -25,8 +25,16 @@ A list of all CCDI studies released is available through the [CCDI Childhood Can
 Details about and access to CCDI resources can be accessed by several routes.
 
 1. Click to open a resource page from the carousel on the Home page hero banner.
+
+   ![Home page hero banner carousel](https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/user_guid_images/user-guide-home-hero-banner-carousel.jpg)
+
 2. Click a resource icon from the resources section on the Home page.
+
+   ![Resources section on the Home page](https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/user_guid_images/user-guide-home-resources-section.png)
+
 3. Click a resource option from the navigation bar dropdown menus.
+
+   ![Navigation bar dropdown menus](https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/user_guid_images/user-guide-navigation-dropdown-menus.png)
 
 Note that clicking via any of these routes will take you to a dedicated CCDI Hub informational page when one exists, or directly to the corresponding application when there is no separate Hub page.
 
