@@ -43,7 +43,7 @@ newsImgUrlList:
 | Property | Value |
 | --- | --- |
 | id | ccdi_webinar_12282026 |
-| slug |   Join the next CCDI <a href="https://test.com/"> Join  </a>  Monthly Webinar  Series on January 12. Register now! |
+| slug |   Join the next CCDI <a style="padding:4px" href="https://test.com/"> Join  </a>  Monthly Webinar  Series on January 12. Register now! |
 | latestUpdate | true |
 | latestUpdateOrder | 1 |
 
