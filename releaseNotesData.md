@@ -40,7 +40,7 @@ Additional details are listed below:
 | slug | Browse the latest MCI enrollment data and December updates to CCDI resources |
 | contentType | |
 | latestUpdate | true |
-| latestUpdateOrder | 1 |
+| latestUpdateOrder | 2 |
 
 # CCDI Hub Release 3.1.2
 ### November 24, 2026 | Release Notes
