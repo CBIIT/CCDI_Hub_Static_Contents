@@ -38,12 +38,13 @@ newsImgUrlList:
 
 | | |
 | --- | --- |
-| <p>Join the next CCDI Monthly Webinar Series on January 12 to explore how expert-curated pediatric cancer variant classifications and their supporting evidence can be shared across the CCDI data ecosystem. Nationwide Children’s Hospital Principal Investigator Dr. Alex Wagner will cover how the Institute for Genomic Medicine is making genomic variant knowledge available as a standards-based resource. <a href="https://events.cancer.gov/ccdi/webinar/registration" target="_blank" rel="noopener noreferrer">Register for the event</a>.</p> | <img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_January%2012-%20AlexWagner.png" width="220" alt="Portrait of Alex Wagner"> |
+| <p>Join the next CCDI Monthly Webinar Series on January 12 to explore how expert-curated pediatric cancer variant classifications and their supporting evidence can be shared across the CCDI data ecosystem. Nationwide Children’s Hospital Principal Investigator Dr. Alex Wagner will cover how the Institute for Genomic Medicine is making genomic variant knowledge available as a standards-based resource. <a href="https://events.cancer.gov/ccdi/webinar/registration" target="_blank" rel="noopener noreferrer">Register for the event</a>.</p> | <img src="https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_January%2012-%20AlexWagner_home.png" width="220" alt="Portrait of Alex Wagner"> |
 
 | Property | Value |
 | --- | --- |
 | id | ccdi_webinar_12282026 |
 | slug | Join the next CCDI Monthly Webinar Series on January 12. Register now! |
+| homeImg | https://raw.githubusercontent.com/CBIIT/CCDI_Hub_Assets/main/Image/News/News_January%2012-%20AlexWagner_home.png |
 | latestUpdate | true |
 | latestUpdateOrder | 1 |
 
